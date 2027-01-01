@@ -49,9 +49,9 @@ https://streaming.astrakhan.ru/telplushd/playlist.m3u8
 #EXTINF:0,Classic Arts Showcase
 #EXTGRP:Unsorted
 https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
-#EXTINF:0,НТВ HD
+#EXTINF:0,НТВ
 #EXTGRP:Unsorted
-http://91.205.196.18:8000/play/a015
+https://flussonic.mkpnet.ru/tv-1bc5d712ea5ace74/video.m3u8?token=test
 #EXTINF:0,Звезда
 #EXTGRP:Unsorted
 https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
