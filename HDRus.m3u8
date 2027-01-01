@@ -127,6 +127,9 @@ http://91.205.196.18:8000/play/a019
 #EXTINF:0,СТС international
 #EXTGRP:Unsorted
 http://91.205.196.18:8000/play/a036
+#EXTINF:0,СТС love
+#EXTGRP:Unsorted
+http://flussonic.mkpnet.ru/tv-b9f0884f9a81b8c6/video.m3u8
 #EXTINF:0,ОТР
 #EXTGRP:Unsorted
 https://flussonic.mkpnet.ru/tv-22ed9087cd194d2b/video.m3u8
