@@ -34,7 +34,7 @@ https://flussonic.mkpnet.ru/tv-6627128383f0f7a9/video.m3u8
 #EXTINF:0,ТВЦ
 #EXTGRP:Unsorted
 https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/12ed865707c77a12eeecfa3177775684--tvc-res--vd9221_480p_2--tracks-v1a1--mono.m3u8
-#EXTINF:0,Россия 1 HD
+#EXTINF:0,Россия 1 
 #EXTGRP:Unsorted
 https://flussonic.mkpnet.ru/tv-d696bdfd6a0e4373/video.m3u8
 #EXTINF:0,Россия Культура
