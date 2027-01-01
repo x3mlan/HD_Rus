@@ -58,9 +58,9 @@ https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:0,Мир
 #EXTGRP:Unsorted
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
-#EXTINF:0,ТНТ HD
+#EXTINF:0,ТНТ
 #EXTGRP:Unsorted
-http://91.205.196.18:8000/play/a017
+http://85.117.61.84/tnt/index.m3u8
 #EXTINF:0,ТНТ4 HD
 #EXTGRP:Unsorted
 http://91.205.196.18:8000/play/a018
