@@ -102,7 +102,7 @@ http://109.94.1.3:8080/25/index.m3u8
 https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/tracks-v1a1/mono.m3u8
 #EXTINF:0,Домашний
 #EXTGRP:Unsorted
-http://91.205.196.18:8000/play/a01b
+https://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8?token=test
 #EXTINF:0,Теледом ТВ
 #EXTGRP:Unsorted
 http://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
