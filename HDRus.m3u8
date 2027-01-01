@@ -222,6 +222,9 @@ https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8
 #EXTGRP:Music
 https://bss1.neterra.tv/magictv/stream_1.m3u8
 
+#EXTINF:0,WORLD BILLIARDS
+#EXTGRP:Music
+https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8
 #EXTINF:0,beIN SPORTS XTRA
 #EXTGRP:Sport
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
